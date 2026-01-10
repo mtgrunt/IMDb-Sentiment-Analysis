@@ -1,5 +1,11 @@
 # IMDb Sentiment Analysis
 
+![Python](https://img.shields.io/badge/Python-3.8+-blue?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
+
 A comprehensive machine learning project that performs sentiment analysis on IMDb movie reviews using pre-trained BERT models. This beginner-friendly project demonstrates data science and machine learning applications in the entertainment industry.
 
 ## Features
@@ -35,9 +41,10 @@ Uses `distilbert-base-uncased-finetuned-sst-2-english` - a pre-trained DistilBER
 
 ### Setup Steps
 
-1. **Clone or download this project**
+1. **Clone this repository**
 ```bash
-cd imdb-sentiment-analysis
+git clone https://github.com/mtgrunt/IMDb-Sentiment-Analysis.git
+cd IMDb-Sentiment-Analysis
 ```
 
 2. **Create a virtual environment (recommended)**
